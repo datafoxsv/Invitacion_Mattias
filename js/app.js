@@ -19,7 +19,7 @@
   // La confirmación ya NO se guarda en Google Sheets: se envía como mensaje de
   // WhatsApp al número de Matthias Castellón. Incluye código de país (503 = El Salvador).
   // Si el número no es de El Salvador, cambia el "503" por el código correcto.
-  const WHATSAPP_NUMBER = "50373076102"; // 7875-5594
+  const WHATSAPP_NUMBER = "50373076102"; // 7307-6102
 
   // Cada invitado tiene incluido 2 pupusas tradicionales y 1 bebida.
   const PUPUSA_OPTIONS = [
